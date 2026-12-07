@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ghrit-igl/cyber-sentinel"><img src="https://img.shields.io/badge/Security-ReDoS--Immune-red?style=for-the-badge&logo=shield" alt="ReDoS Immunity"/></a>
-  <a href="https://github.com/Ghrit-igl/cyber-sentinel"><img src="https://img.shields.io/badge/Latency-Microsecond-orange?style=for-the-badge" alt="Latency"/></a>
-  <a href="https://github.com/Ghrit-igl/cyber-sentinel"><img src="https://img.shields.io/badge/Detection-Shannon_Entropy-crimson?style=for-the-badge" alt="Entropy Detection"/></a>
+  <a href="https://github.com/Minato95-ayu/cyber-sentinel"><img src="https://img.shields.io/badge/Security-ReDoS--Immune-red?style=for-the-badge&logo=shield" alt="ReDoS Immunity"/></a>
+  <a href="https://github.com/Minato95-ayu/cyber-sentinel"><img src="https://img.shields.io/badge/Latency-Microsecond-orange?style=for-the-badge" alt="Latency"/></a>
+  <a href="https://github.com/Minato95-ayu/cyber-sentinel"><img src="https://img.shields.io/badge/Detection-Shannon_Entropy-crimson?style=for-the-badge" alt="Entropy Detection"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" alt="License"/></a>
 </p>
 
@@ -25,7 +25,7 @@
 
 ## 🏛️ System Architecture
 
-`mermaid
+```mermaid
 flowchart TD
     RAW["Raw Network Ingestion / Socket Stream"] --> IP["CIDR Subnet Classifier"]
     IP -->|"Trusted IP Range"| PASS["Fast-Path Allow"]
@@ -40,7 +40,7 @@ flowchart TD
     REDOS -->|"Severity >= 8"| BLOCK["Automated IP Block & Packet Drop"]
     ENTROPY -->|"High Entropy"| QUARANTINE["Quarantine Encrypted Payload"]
     DEBRUIJN --> ALERT["Generate Forensics Incident Log"]
-`
+```
 
 ---
 
@@ -48,10 +48,10 @@ flowchart TD
 
 `ash
 aayu run examples/cyber_sentinel_siem.aayu
-`
+```
 
 Output:
-`
+```
 ==================================================
    AAYU PROJECT 2: CYBER SENTINEL & SIEM ENGINE   
 ==================================================
@@ -68,9 +68,9 @@ Output:
 ==================================================
    PROJECT 2: CYBER SENTINEL EXECUTION SUCCESS!   
 ==================================================
-`
+```
 
 ---
 
 ## 📄 License
-MIT License (c) 2026 Ayush Kaushik ([@Ghrit-igl](https://github.com/Ghrit-igl)).
+MIT License (c) 2026 Ayush Kaushik ([@Minato95-ayu](https://github.com/Minato95-ayu)).
