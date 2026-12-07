@@ -46,7 +46,7 @@ flowchart TD
 
 ## 🔬 Live Execution Demonstration
 
-`ash
+```bash
 aayu run examples/cyber_sentinel_siem.aayu
 ```
 
